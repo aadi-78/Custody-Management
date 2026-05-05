@@ -1,3 +1,4 @@
+
 # Custody Management System
 
 A secure, full-stack criminal records and evidence management system built with FastAPI (Python) and Vanilla JavaScript.
@@ -278,3 +279,7 @@ This project is for educational purposes.
 ## Contact
 
 For questions or issues, please refer to the project documentation.
+=======
+# Custody-Management
+Custody Management System is a secure digital platform designed to track, manage, and monitor custody records efficiently. It ensures data integrity, real-time updates, role-based access, and transparency, improving accountability and reducing manual errors in institutional or legal environments.
+>>>>>>> f8c8fcc30c79ae8009191ff7851eddae62072cbf
