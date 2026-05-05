@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criminal Records & Evidence Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li><button onclick="toggleDarkMode()" style="background: none; border: none; font-size: 1rem; cursor: pointer; padding: 0.5rem 1rem; border-radius: var(--radius);">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Landing Section -->
+<section class="landing">
+    <div class="landing-text">
+        <h1>Criminal Records & Digital Evidence</h1>
+        <p>Secure criminal case management, chain of custody tracking, and cybersecurity-protected evidence storage for modern law enforcement.</p>
+    </div>
+    <div class="landing-images">
+        <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&auto=format&fit=crop&q=60" alt="Criminal Investigation Records" />
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&auto=format&fit=crop&q=60" alt="Cybersecurity Network Protection" />
+    </div>
+</section>
+
+
+    <!-- Forms Section -->
+    <section class="forms-section">
+        <div class="form-container" id="signupFormContainer">
+            <h2>Sign Up</h2>
+            <form id="signupForm">
+                <input type="text" id="signupUsername" placeholder="Username" required>
+                <input type="email" id="signupEmail" placeholder="Email" required>
+                <input type="password" id="signupPassword" placeholder="Password" required>
+                <button type="submit">Sign Up</button>
+            </form>
+            <p>Already have an account? <span id="showLogin">Login</span></p>
+        </div>
+
+        <div class="form-container" id="loginFormContainer" style="display:none;">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input type="text" id="loginUsername" placeholder="Username" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <p>Don't have an account? <span id="showSignup">Sign Up</span></p>
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>

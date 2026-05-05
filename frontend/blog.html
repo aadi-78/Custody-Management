@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Criminal Records & Evidence</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li>
+                <button onclick="toggleDarkMode()" 
+                style="background: none; border: none; font-size: 1rem; cursor: pointer; padding: 0.5rem 1rem; border-radius: var(--radius);">
+                🌙
+                </button>
+            </li>
+        </ul>
+    </nav>
+    <h1>Blog</h1>
+    <p>Latest updates and insights</p>
+</header>
+
+<script>
+    function toggleDarkMode() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+            document.documentElement.removeAttribute('data-theme');
+            localStorage.setItem('darkMode', 'false');
+        } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            localStorage.setItem('darkMode', 'true');
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedMode = localStorage.getItem('darkMode');
+        if (savedMode === 'true') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    });
+</script>
+
+<section style="max-width: 900px; margin: 3rem auto; padding: 0 2rem;">
+    <div style="display: grid; gap: 1.5rem;">
+
+        <article style="padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);">
+            <h2>🔐 Advanced Cybersecurity Protocols Implemented</h2>
+            <p style="font-size: 0.875rem; color: var(--muted-foreground);">January 2026</p>
+            <p>We have implemented AES-256 encryption and zero-knowledge architecture to secure sensitive criminal records. These technologies ensure that data remains confidential and protected from unauthorized access at all times.</p>
+            <p>
+                <a href="https://ierj.in/journal/index.php/ierj/article/view/3354" target="_blank">View Research Paper</a>
+            </p>
+        </article>
+
+        <article style="padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);">
+            <h2>🕵️ Chain of Custody with Blockchain</h2>
+            <p style="font-size: 0.875rem; color: var(--muted-foreground);">December 2025</p>
+            <p>Blockchain technology ensures that every action performed on digital evidence is recorded in an immutable ledger, making the system highly secure and transparent.</p>
+            <p>
+                <a href="https://papers.academic-conferences.org/index.php/iccws/article/view/2025" target="_blank">Open Paper</a>
+            </p>
+        </article>
+
+        <article style="padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);">
+            <h2>📂 Managing Digital Evidence Efficiently</h2>
+            <p style="font-size: 0.875rem; color: var(--muted-foreground);">November 2025</p>
+            <p>This guide explains how to securely store, manage, and retrieve digital evidence while maintaining its authenticity and legal validity.</p>
+            <p>
+                <a href="https://iieta.org/journals/ijsse/paper/10.18280/ijsse.130118" target="_blank">View Study</a>
+            </p>
+        </article>
+
+        <article style="padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);">
+            <h2>🔍 Blockchain-Based Evidence Framework</h2>
+            <p style="font-size: 0.875rem; color: var(--muted-foreground);">October 2025</p>
+            <p>This framework uses blockchain and smart contracts to ensure secure evidence tracking and tamper-proof storage.</p>
+            <p>
+                <a href="https://www.researchgate.net/publication/380909587" target="_blank">Read Full PDF</a>
+            </p>
+        </article>
+
+        <article style="padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);">
+            <h2>⚖️ Evidence Integrity in Digital Forensics</h2>
+            <p style="font-size: 0.875rem; color: var(--muted-foreground);">September 2025</p>
+            <p>Maintaining integrity is crucial for court admissibility. Chain of custody ensures proper tracking of evidence lifecycle.</p>
+            <p>
+                <a href="https://milestoneresearch.in/JOURNALS/index.php/IJHCI/article/view/289" target="_blank">Explore Paper</a>
+            </p>
+        </article>
+
+        <article style="padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);">
+            <h2>📊 Secure Evidence Storage Using Blockchain</h2>
+            <p style="font-size: 0.875rem; color: var(--muted-foreground);">August 2025</p>
+            <p>Blockchain ensures decentralized, tamper-proof storage of sensitive data in forensic systems.</p>
+            <p>
+                <a href="https://www.scitepress.org/Papers/2025/138853/138853.pdf" target="_blank">Download PDF</a>
+            </p>
+        </article>
+
+        <article style="padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);">
+            <h2>🌐 Modern Digital Forensics with Blockchain</h2>
+            <p style="font-size: 0.875rem; color: var(--muted-foreground);">July 2025</p>
+            <p>Blockchain improves transparency, traceability, and trust in digital investigations.</p>
+            <p>
+                <a href="https://journal.scsa.ge/papers/forensic-chain-ethereum-blockchain-based-digital-forensics-chain-of-custody/" target="_blank">Read More</a>
+            </p>
+        </article>
+
+        <article style="padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);">
+            <h2>🔐 Encryption in Evidence Protection</h2>
+            <p style="font-size: 0.875rem; color: var(--muted-foreground);">June 2025</p>
+            <p>Encryption techniques like AES ensure that digital evidence remains confidential and secure during transmission and storage.</p>
+            <p>
+                <a href="https://ierj.in/journal/index.php/ierj/article/view/3354" target="_blank">View Paper</a>
+            </p>
+        </article>
+
+    </div>
+</section>
+
+</body>
+</html>

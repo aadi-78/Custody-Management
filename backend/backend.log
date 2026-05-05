@@ -1,0 +1,23 @@
+INFO:     Started server process [13624]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58482 - "POST /auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34704 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34712 - "POST /documents/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33612 - "GET /documents/1/file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41978 - "GET /static/dashboard.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57098 - "GET /static/index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57098 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57100 - "GET /static/script.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57100 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57100 - "GET /static/dashboard.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57100 - "GET /static/dashboard.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57100 - "GET /static/admin.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57100 - "GET /static/admin.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57100 - "GET /static/about.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57100 - "GET /static/blog.html HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13624]

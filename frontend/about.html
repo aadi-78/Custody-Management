@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Criminal Records & Evidence</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><button onclick="toggleDarkMode()" style="background: none; border: none; font-size: 1rem; cursor: pointer; padding: 0.5rem 1rem; border-radius: var(--radius);">🌙</button></li>
+        </ul>
+    </nav>
+    <h1>About</h1>
+    <p>Learn more about our digital custody management system</p>
+</header>
+
+<script>
+    function toggleDarkMode() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+            document.documentElement.removeAttribute('data-theme');
+            localStorage.setItem('darkMode', 'false');
+        } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            localStorage.setItem('darkMode', 'true');
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedMode = localStorage.getItem('darkMode');
+        if (savedMode === 'true') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    });
+</script>
+
+<section style="max-width: 800px; margin: 3rem auto; padding: 0 2rem;">
+    <h2>Our Mission</h2>
+    <p style="margin-top: 1rem; line-height: 1.7;">
+        Our mission is to transform the traditional methods of handling criminal records and digital evidence into a secure, 
+        efficient, and technology-driven system. In many existing frameworks, evidence management suffers from lack of 
+        transparency, vulnerability to tampering, and inefficiencies due to manual processes. These challenges often result 
+        in delays in investigations and reduced trust in legal outcomes. Our platform is designed to eliminate these gaps by 
+        integrating cybersecurity, automation, and real-time accessibility. By doing so, we aim to ensure that every piece of 
+        evidence is preserved with integrity, tracked with precision, and made accessible in a controlled and lawful manner. 
+        Ultimately, we strive to support law enforcement agencies in delivering faster, more reliable, and legally compliant justice.
+    </p>
+    
+    <ul style="margin-top: 1.2rem; line-height: 1.7;">
+        <li><strong>Issue:</strong> Evidence tampering and unauthorized access compromise case reliability.<br>
+            <strong>Approach:</strong> Implementation of strong encryption and secure authentication mechanisms to protect data integrity.</li>
+        
+        <li><strong>Issue:</strong> Lack of proper tracking leads to broken chain of custody.<br>
+            <strong>Approach:</strong> Automated logging system that records every interaction with time-stamped audit trails.</li>
+        
+        <li><strong>Issue:</strong> Fragmented and unorganized case data slows down investigations.<br>
+            <strong>Approach:</strong> Centralized digital platform for structured storage and quick retrieval of information.</li>
+        
+        <li><strong>Issue:</strong> Manual processes increase chances of human error.<br>
+            <strong>Approach:</strong> Smart system workflows and automation to reduce dependency on manual handling.</li>
+        
+        <li><strong>Issue:</strong> Limited transparency reduces accountability in legal procedures.<br>
+            <strong>Approach:</strong> Transparent and traceable system ensuring accountability at every step.</li>
+    </ul>
+
+    <h2 style="margin-top: 2.5rem;">Key Features</h2>
+    <div style="display: grid; gap: 1rem; margin-top: 1rem;">
+        
+        <div style="padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius);">
+            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.5rem;">🔐 Cybersecurity Protection</h3>
+            <p style="font-size: 0.9rem; color: var(--muted-foreground); margin: 0; line-height: 1.6;">
+                This feature ensures that all criminal records and digital evidence are protected using advanced encryption 
+                standards and secure storage systems. It incorporates multi-factor authentication, access control policies, 
+                and real-time monitoring to prevent unauthorized access. The system is designed to detect and respond to 
+                potential threats, thereby maintaining confidentiality and safeguarding sensitive information.
+            </p>
+        </div>
+
+        <div style="padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius);">
+            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.5rem;">📋 Chain of Custody</h3>
+            <p style="font-size: 0.9rem; color: var(--muted-foreground); margin: 0; line-height: 1.6;">
+                The system maintains a comprehensive and tamper-proof record of every action performed on a piece of evidence. 
+                Each entry includes user identification, timestamps, and activity details, ensuring full traceability. This 
+                strengthens legal admissibility by providing verifiable proof that the evidence has been handled correctly 
+                throughout its lifecycle.
+            </p>
+        </div>
+
+        <div style="padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius);">
+            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.5rem;">🕵️ Criminal Case Management</h3>
+            <p style="font-size: 0.9rem; color: var(--muted-foreground); margin: 0; line-height: 1.6;">
+                This feature enables efficient management of case files, suspect details, and associated evidence within a 
+                unified interface. It allows investigators to organize, update, and retrieve information seamlessly, improving 
+                coordination between departments and ensuring that critical data is always accessible when needed.
+            </p>
+        </div>
+
+        <div style="padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius);">
+            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.5rem;">📊 Evidence Analytics</h3>
+            <p style="font-size: 0.9rem; color: var(--muted-foreground); margin: 0; line-height: 1.6;">
+                The analytics component provides valuable insights into case progress, system usage, and evidence tracking. 
+                Through dashboards and reports, users can monitor performance metrics, identify bottlenecks, and make 
+                data-driven decisions to enhance investigation efficiency and resource management.
+            </p>
+        </div>
+    </div>
+
+    <h2 style="margin-top: 2.5rem;">Conclusion</h2>
+    <p style="margin-top: 1rem; line-height: 1.7;">
+        In conclusion, this digital custody management system represents a significant advancement in the way criminal 
+        records and evidence are handled. By combining security, transparency, and efficiency, the platform addresses the 
+        critical shortcomings of traditional systems. It not only enhances the reliability and integrity of evidence but also 
+        supports faster and more accurate investigations. As technology continues to evolve, such systems will play a vital 
+        role in strengthening the justice system and ensuring that legal processes are both trustworthy and future-ready.
+    </p>
+</section>
+</body>
+</html>
